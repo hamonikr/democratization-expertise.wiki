@@ -114,7 +114,7 @@ Github 클릭하여 자신의 계정과 연동, 연결할 repository의 project 
 Overview 에서 발생한 버그 갯수, 중복률 등을 확인할 수 있다.
 
 <br/><br/><br/>
-3.
+4.
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fs8pMu%2FbtqF1AvbnQc%2FoO0TQ9cPuCbIZtM195Lmr0%2Fimg.png)
 
 버그 항목에 들어가 발생한 버그들의 리스트 중 하나를 클릭한다.
@@ -122,16 +122,33 @@ Overview 에서 발생한 버그 갯수, 중복률 등을 확인할 수 있다.
  
 <br/><br/><br/>
 
-3.
+5.
 
 ![스크린샷, 2020-07-28 17-14-40](https://user-images.githubusercontent.com/55476302/88638004-dbb72800-d0f5-11ea-95c7-4ab91a2c4351.png)
 
-Why is this an issu? 를 클릭하면 버그가 발생한 이유와 고치는 방법을 설명하는 창이 뜬다.
+Why is this an issue? 를 클릭하면 버그가 발생한 이유와 고치는 방법을 설명하는 창이 뜬다.
 
  
 <br/><br/><br/>
-4. 해당 버그를 수정한다.
+6. 해당 버그를 수정한다.
 
+<br/><br/><br/>
+7. 
+
+![스크린샷, 2020-07-28 17-22-15](https://user-images.githubusercontent.com/55476302/88638843-fd64df00-d0f6-11ea-8ab2-14512132093e.png)
+
+버그를 수정했다면 Open 의 Resolve as fixed 를 클릭해 버그가 해결된 것으로 설정한다.
+
+이 외에도 다양한 상태로 버그를 설정할 수 있다.
+
+<br/><br/>
+![스크린샷, 2020-07-28 17-26-45](https://user-images.githubusercontent.com/55476302/88639278-9136ab00-d0f7-11ea-8a6b-d080db24d12c.png)
+
+Bulk Change Issue(s) 를 클릭해 여러개 버그의 상태를 한번에 변경할 수 있다. 이를 통해 고치지 않아도 되는 버그들의 상태를 Resolve as won't fix 로 한번에 변경할 수 있다.
+
+
+
+<br/><br/><br/><br/>
 이후 수정한 프로젝트를 반영해 오픈소스 프로젝트에 참여하는 방법은 아래의 링크를 참고하세요.
 
 https://yeji0407.github.io/open/source/2020/07/28/github-opensource.html
